@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --sky: #d6f0ff;
+  --sky-mid: #b6e2fb;
+  --sky-deep: #7cc6f5;
+  --ocean: #1f6fb5;
+  --ocean-dark: #0f4a8a;
+  --cream: #fff9e6;
+  --pink: #ffb6d5;
+}
+
+body {
+  background: linear-gradient(180deg, #cfeaff 0%, #e6f5ff 60%, #fff9e6 100%);
+  color: var(--ocean-dark);
+  font-family: 'Noto Sans KR', 'Comic Sans MS', cursive, Arial, sans-serif;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+.animate-wiggle {
+  animation: wiggle 4s ease-in-out infinite;
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-3deg); }
+  50% { transform: rotate(3deg); }
+}
+
+.animate-bubble {
+  animation: bubble 6s ease-in infinite;
+}
+
+@keyframes bubble {
+  0% { transform: translateY(0) scale(1); opacity: 0.6; }
+  100% { transform: translateY(-200px) scale(1.2); opacity: 0; }
+}
+
+.cloud-card {
+  background: white;
+  border: 3px solid var(--sky-deep);
+  border-radius: 28px;
+  box-shadow: 0 6px 0 var(--sky-mid), 0 10px 24px rgba(31, 111, 181, 0.15);
+}
